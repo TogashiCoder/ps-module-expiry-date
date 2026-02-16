@@ -6,9 +6,9 @@ Module PrestaShop : **Date d'expiration par produit**.
 - **Back Office** : champ "Date d'expiration" sur la fiche produit ; colonne dans la liste produits.
 - **Front Office** : affiche "Expire le : JJ/MM/AAAA" sur la fiche produit si la date est renseignée ; sinon rien.
 
-## Prérequis
+## Prérequis / Compatibility
 
-- PrestaShop 8.x
+- PrestaShop 8.0 – 9.x (tested on 8.x and 9.x)
 
 ## Installation
 
@@ -20,9 +20,9 @@ Module PrestaShop : **Date d'expiration par produit**.
    ```
    Le dossier du module doit s’appeler `expirydate` (nom technique du module).
 
-2. Dans le Back Office : **Modules > Module Manager**, rechercher **"Date d'expiration produit"**, puis **Installer**.
+3. Dans le Back Office : **Modules > Module Manager**, rechercher **"Date d'expiration produit"**, puis **Installer**.
 
-3. Vider le cache si besoin.
+4. Vider le cache si besoin. Aucun secret ni clé requise ; le module ne stocke que la date d’expiration par produit.
 
 ## Utilisation
 
