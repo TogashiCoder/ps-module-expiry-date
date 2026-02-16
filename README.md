@@ -16,7 +16,7 @@ Module PrestaShop : **Date d'expiration par produit**.
 2. Cloner le module dans `modules/` de votre installation PrestaShop :
    ```bash
    cd /chemin/vers/presta-site
-   git clone <url-du-repo> modules/expirydate
+   git clone https://github.com/TogashiCoder/ps-module-expiry-date.git modules/expirydate
    ```
    Le dossier du module doit s’appeler `expirydate` (nom technique du module).
 
