@@ -1,0 +1,4 @@
+services:
+  expirydate.form.product_form_modifier:
+    class: PrestaShop\Module\ExpiryDate\Form\ProductFormModifier
+    public: true
